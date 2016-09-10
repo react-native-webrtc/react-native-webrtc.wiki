@@ -8,16 +8,17 @@ The webrtc library of this repository is based on [webrtc-build-script](https://
 
 **webRTC git branch mapping revision:**
 
-[wertc git repo](https://chromium.googlesource.com/external/webrtc)
-[chrome release history wiki](https://en.wikipedia.org/wiki/Google_Chrome_release_history)
+[wertc git repo](https://chromium.googlesource.com/external/webrtc)  
+[chrome release history wiki](https://en.wikipedia.org/wiki/Google_Chrome_release_history)  
 
-45 -> #9565
-46 -> #9745
-47 -> #10155
-48 -> #10622
-49 -> #11252
-50 -> #11765
-51 -> #12279
-52 -> #12798
-53 -> #13317 ( Stable )
-54 -> #13869 ( Beta )
+
+45 -> #9565  
+46 -> #9745  
+47 -> #10155  
+48 -> #10622  
+49 -> #11252  
+50 -> #11765  
+51 -> #12279  
+52 -> #12798  
+53 -> #13317 ( Stable )  
+54 -> #13869 ( Beta )  
