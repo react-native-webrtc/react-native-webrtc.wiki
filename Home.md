@@ -7,7 +7,7 @@
 `${branch_name} stable (${branched_from_revision})(+${Cherry-Picks-Num}-${Last-Cherry-Picks-Revision})`
 
 * the webrtc revision in brackets is extracting frrom `Cr-Branched-From` instead `Cr-Commit-Position`  
-* the number follows with `#` is the additional amount of cherry-picks since `Branched-From` revision.
+* the number follows with `+` is the additional amount of cherry-picks since `Branched-From` revision.
 
 
 | react-native-webrtc | WebRTC(ios) | WebRTC(android)  | npm published | note |
