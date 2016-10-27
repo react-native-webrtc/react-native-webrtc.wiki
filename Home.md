@@ -9,6 +9,8 @@
 * the webrtc revision in brackets is extracting frrom `Cr-Branched-From` instead `Cr-Commit-Position`  
 * the number follows with `+` is the additional amount of cherry-picks since `Branched-From` revision.
 
+### note:
+the order of commit revision is nothing to do with the order of cherry-picks, for example, the esarlier committed `cherry-pick-#2` may have higher revision than `cherry-pick-#3` and vice versa.
 
 | react-native-webrtc | WebRTC(ios) | WebRTC(android)  | npm published | note |
 | :-------------: | :-------------:| :-----: | :-----: | :-----: | :-----: |
