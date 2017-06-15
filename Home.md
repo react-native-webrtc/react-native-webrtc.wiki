@@ -1,4 +1,4 @@
-**Last Update: 2017-03-24**
+**Last Update: 2017-06-15**
 
 # History of react-native-webrtc
 
