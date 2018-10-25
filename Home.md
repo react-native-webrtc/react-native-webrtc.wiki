@@ -27,5 +27,5 @@ the order of commit revision is nothing to do with the order of cherry-picks, fo
 
 ## WebRTC Links
 
-[wertc git repo](https://chromium.googlesource.com/external/webrtc)  
+[webrtc git repo](https://chromium.googlesource.com/external/webrtc)  
 [chrome release history wiki](https://en.wikipedia.org/wiki/Google_Chrome_release_history)  
